@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>M_Portfolio</title>
+
+        <meta name="description" content="My Portfolio">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+        <link href="https://unpkg.com/destyle.css/destyle.css" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        
+        <link rel="icon" href="images/favicon.ico">
+
+        <script src="https://kit.fontawesome.com/5643d68903.js" crossorigin="anonymous"></script>
+    
+    </head>
+
+    <body>
+      
+        <header class="header">
+            <h1 class="logo">M_Portfolio</h1>
+            
+            <!-- pc用ナビ -->
+            <nav class="pc-nav">
+                <ul>
+                    <li><a href="#hero">ホーム</a></li>
+                    <li><a href="#about">自己紹介</a></li>
+                    <li><a href="#skills">スキル</a></li>
+                    <li><a href="#projects">プロジェクト</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+
+            <!-- スマホ用ナビ -->
+            <button id="menuBtn" class="hamburger" aria-label="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            </header>
+
+            <div id="overlay" class="overlay"></div>
+            
+            <nav id="slideMenu" class="slide-menu">
+                <button id="closeBtn" class="close-btn">×</button>
+                <ul>
+                    <li><a href="#hero">ホーム</a></li>
+                    <li><a href="#about">自己紹介</a></li>
+                    <li><a href="#skills">スキル</a></li>
+                    <li><a href="#projects">プロジェクト</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        
+        <section id="hero">
+            <div  class="hello">
+            <h3>こんにちは、<br>中沢 真史です</h3>
+            <p>
+               独学でプログラミングを学び、Web開発に情熱を持って取り組んでいます。<br>
+               これまで培ったコミュニケーション能力と、新しい技術への探求心を活かして、エンジニアとしてのキャリアをスタートさせたいと考えております。
+            </p>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-mail">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>お問い合わせ</span>
+                </a>
+
+                <a href="https://github.com/" target="_blank" class="btn_outline">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div><!-- /hero-buttons-->
+
+            <!-- 実装予定 -->
+            <div class="icons">
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+        </section>
+
+        <section id="about">
+            <h2>自己紹介</h2>
+
+            <div class="about-cards">
+
+                <div class="about-card">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3>経験職</h3>
+                    <p>
+                        日特建設株式会社にて約1年半、推進工の現場に従事。<br>
+                        その後、松崎酒造株式会社で製造から出荷までを担当。
+                    </p>
+               </div>
+
+                <div class="about-card">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3>学習期間</h3>
+                    <p>
+                        独学で2年間、Web開発を学習。ITスクールでJavaやWebデザインも習得。
+                    </p>
+                </div><!-- /period-->
+
+                <div class="about-card">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3>目標</h3>
+                    <p>ユーザーに価値を届けるプロダクト開発に貢献すること。</p>
+                </div><!-- /goal-->
+
+            </div><!-- /about-cards-->
+                
+            <div class="profile">
+                <div class="icon-circle">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <h3>プロフィール</h3>
+                <p>
+                    前職では、建設業と酒造業の現場で業務に携わってきました。日特建設株式会社では推進工の現場を担当し、安全管理や現場環境の整備を徹底しました。その後の松崎酒造株式会社では、麹造りから製品の出荷まで、幅広く担当しました。
+                </p>
+
+                <p>
+                    こうした経験を通して決められた手順を守る力や状況に応じて周囲と連携する力の重要性を学びました。現在は独学でプログラミングを学び、HTML/CSS/JavaScriptを中心に、Webサイトや簡単なWebアプリケーションの制作に取り組んでいます。
+                </p>
+
+                <p>
+                    これまで培ってきた現場での実行力やコミュニケーション力を活かし、エンジニアとしても着実にスキルを伸ばし、チームに貢献できる存在を目指してます。
+                </p>
+                </div><!-- /profile-->
+            
+        </section>
+
+        <section id="skills">
+            <h2>スキル</h2>
+            <p>独学で習得した技術スタックと、前職で培ったビジネススキル</p>
+            <div class="skills-card">
+
+                <div class="skills-grid">
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>フロントエンド</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>HTML/CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="fa-solid fa-wrench"></i>
+                            <h3>バックエンド</h>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Java</li>
+                            <li>Python</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="fa-solid fa-palette"></i>
+                            <h3>デザイン・ツール</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Figma</li>
+                            <li>Photopea</li>
+                            <li>Photoshop</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="fa-solid fa-user-group"></i>
+                            <h3>ソフトスキル</h3>
+                            </div>
+                                <ul class="skill-tags">
+                                    <li>コミュニケーション</li>
+                                    <li>自己学習能力</li>
+                                    <li>チームワーク</li>
+                                    <li>報連相</li>
+                                    <li>課題整理</li>
+                                </ul>
+                            </div>
+
+                </div><!-- skills-grid-->
+            </div><!-- skills-card -->
+        </section>
+
+        <section id="projects">
+            <h2>プロジェクト</h2>
+            <p>学習過程で作成したプロジェクトの一部をご紹介します</p>
+            
+            <div class="project-gallery">
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/IoculariS-site.png" alt="西洋や異世界の雑貨屋のサイト">
+                    </div>
+
+                    <div class="project-body">
+                        <h3>雑貨屋のサイト</h3>
+                        <p>
+                            架空の雑貨サイトを想定して制作しました。<br>
+                            JavaScriptでメニューや画像に動きをつけ、スマートフォンでも見やすいようレスポンシブデザインにも対応しています。
+                        </p>
+
+                        <div class="project-footer">
+                            <ul class="project-tags">
+                                <li>HTML/CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                                    
+                            <div class="project-links">
+                                <a href="https://github.com/Nakazawa0471/IoculariS" target="_blank" class="btn_outline">
+                                <i class="fa-brands fa-github"></i> Github
+                                </a>
+
+                                <a href="https://nakazawa0471.github.io/IoculariS/" class="btn_outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div><!-- project-footer -->
+                    </div><!-- /project-body -->
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/Lapina-site.png" alt="カフェのサイト">
+                    </div>
+
+                    <div class="project-body">
+                        <h3>カフェのサイト</h3>
+                        <p>
+                            架空のカフェを想定したwebサイトです。<br>
+                            レスポンシブデザインに対応し、スマートフォンでも閲覧できるようにしました。また、スクロール時にセクションごとに止まる挙動を実装し視認性と操作性を意識しました。<br>
+                            Google Mapを埋め込み、店舗の場所が直感的にわかるよう工夫しました。
+                        </p>
+
+                        <div class="project-footer">
+                            <ul class="project-tags">
+                                <li>HTML/CSS</li>
+                                <li>API</li>
+                            </ul>
+                                    
+                            <div class="project-links">
+                                <a href="https://github.com/Nakazawa0471/Lapina-cafe-site" target="_blank" class="btn_outline">
+                                <i class="fa-brands fa-github"></i> Github
+                                </a>
+
+                                <a href="https://nakazawa0471.github.io/Lapina-cafe-site/" class="btn_outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div><!-- project-footer -->
+                        </div>
+                    </div><!-- /project-body -->
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/weather-app.png" alt="天気アプリ">
+                    </div>
+
+                    <div class="project-body">
+                        <h3>天気確認アプリ</h3>
+                        <p>
+                            OpenWeather APIを使用した天気情報取得アプリ。地名検索により、現地の天気や気温をリアルタイムで表示します。<br>
+                            APIの連携の基礎と、取得データの表示処理を学ぶ目的で制作しました。
+                        </p>
+
+                        <div class="project-footer">
+                            <ul class="project-tags">
+                                <li>HTML/CSS</li>
+                                <li>API</li>
+                                <li>Python</li>
+                                <li>Flask</li>
+                            </ul>
+                                    
+                            <div class="project-links">
+                                <a href="https://github.com/Nakazawa0471/weather_app" target="_blank" class="btn_outline">
+                                <i class="fa-brands fa-github"></i> Github
+                                </a>
+
+                                <a href="https://weather-app-rf6y.onrender.com/" class="btn_outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div><!-- project-footer -->
+                    </div><!-- /project-body -->
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/omikuji-app.png" alt="おみくじアプリ">
+                    </div>
+
+                    <div class="project-body">
+                        <h3>おみくじアプリ</h3>
+                        <p>
+                            ランダムな結果を出力するおみくじアプリ。結果をX(旧:Twitter)に投稿できる機能を実装しました。
+                        </p>
+
+                        <div class="project-footer">
+                            <ul class="project-tags">
+                                <li>HTML/CSS</li>
+                                <li>Python</li>
+                                <li>Flask</li>
+                            </ul>
+                                    
+                            <div class="project-links">
+                                <a href="https://github.com/Nakazawa0471/flask-omikuji" target="_blank" class="btn_outline">
+                                <i class="fa-brands fa-github"></i> Github
+                                </a>
+
+                                <a href="https://flask-omikuji.onrender.com/" class="btn_outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div><!-- project-footer -->
+                    </div><!-- /project-body -->
+                </article>
+
+
+            </div><!-- /project-gallery -->
+        </section>
+
+        <section id="contact">
+            <h2>お問い合わせ</h2>
+            <p>ご質問やお仕事のご相談など、お気軽にお問い合わせください</p>
+
+            <div class="contact-wrap">
+
+                <div class="contact-box">
+                    <h3>メッセージを送る</h3>
+                    <form action="#">
+                        <div>
+                            <label for="name">お名前</label>
+                            <input type="text" id="name" name="your-name" placeholder="山田 太郎">
+                        </div>
+
+                        <div>
+                            <label for="email">メールアドレス</label>
+                            <input type="email" id="email" name="your-email" placeholder="your.email.example.com">
+                        </div>
+
+                        <div>
+                            <label for="message">メッセージ</label>
+                            <textarea id="message" name="your-message" placeholder="お問い合わせ内容をご記入ください"></textarea>
+                        </div>
+
+                        <input type="submit" class="button" value="送信する">
+                    </form>
+                </div><!-- /contact-box -->
+
+                <div class="contact-box">
+                    <h3>連絡先情報</h3>
+                    <dl>
+                        <dt><i class="fa-regular fa-envelope"></i>メール</dt>
+                        <dd>masafumi.nakzawa0471@gmail.com</dd>
+                    </dl>
+                </div>
+            </div><!-- contact-wrap -->
+            
+        </section>
+
+        <footer>
+            <p>&copy; 2025 M_Portfolio. All rights reserved.</p>
+        </footer>
+        
+        <script src="js/script.js"></script>
+    </body>
+</html>
